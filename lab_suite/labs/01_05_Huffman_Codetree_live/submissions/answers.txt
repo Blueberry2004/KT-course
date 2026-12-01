@@ -1,0 +1,2 @@
+Hat die NiceGUI App funktioniert? Im Falle nein, welche Probleme traten auf?
+Die NiceGUI-App ließ sich starten und öffnete die Übung „Huffman-Tree“ im Browser. Die Oberfläche wurde ohne sichtbare Fehlermeldung geladen. Ein Huffman-Codebaum war im sichtbaren Bereich noch nicht zu sehen.
