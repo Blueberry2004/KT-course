@@ -1,0 +1,23 @@
+Analyze the file:  C:\Users\harun\KT-course\lab_suite\labs\01_04_Datenkompression\sidedata/sampletext.txt
+Total number of words:     15
+Number of different words: 13
+
+-------Table of words:-----------------------------------------
+                          Musik | cnt=  2    p=0.133   H=2.907 bit/word   H_av=0.388 bit/word
+                            Box | cnt=  2    p=0.133   H=2.907 bit/word   H_av=0.388 bit/word
+                           Mein | cnt=  1    p=0.067   H=3.907 bit/word   H_av=0.260 bit/word
+                          Handy | cnt=  1    p=0.067   H=3.907 bit/word   H_av=0.260 bit/word
+                         sendet | cnt=  1    p=0.067   H=3.907 bit/word   H_av=0.260 bit/word
+                            per | cnt=  1    p=0.067   H=3.907 bit/word   H_av=0.260 bit/word
+                      Bluetooth | cnt=  1    p=0.067   H=3.907 bit/word   H_av=0.260 bit/word
+                             an | cnt=  1    p=0.067   H=3.907 bit/word   H_av=0.260 bit/word
+                          meine | cnt=  1    p=0.067   H=3.907 bit/word   H_av=0.260 bit/word
+                            Die | cnt=  1    p=0.067   H=3.907 bit/word   H_av=0.260 bit/word
+                         spielt | cnt=  1    p=0.067   H=3.907 bit/word   H_av=0.260 bit/word
+                            die | cnt=  1    p=0.067   H=3.907 bit/word   H_av=0.260 bit/word
+                             ab | cnt=  1    p=0.067   H=3.907 bit/word   H_av=0.260 bit/word
+-----------------------------------------------------------------
+
+Average Entropy H = 3.640 bit/word
+Total Entropy of 15 words H=54.603 bit (7 bytes)
+Size of text file: 80 bytes
